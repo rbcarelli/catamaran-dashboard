@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-27T18:28:11.144Z",
+  "updatedAt": "2026-11-27T18:28:34.131Z",
   "items": [
     {
       "at": "2026-10-07T01:39:48.023Z",
@@ -1190,6 +1190,16 @@
       "year": 2009,
       "action": "skip",
       "note": ""
+    },
+    {
+      "at": "2026-11-27T18:28:34.131Z",
+      "boatId": "mcconaghy-52-1998-puerto-vallarta",
+      "title": "McConaghy Bermuda 52",
+      "builder": "McConaghy",
+      "model": "Bermuda 52",
+      "year": 1998,
+      "action": "note",
+      "note": "This is not a catamaran"
     }
   ],
   "byId": {
@@ -2122,6 +2132,16 @@
       "year": 2009,
       "action": "skip",
       "note": ""
+    },
+    "mcconaghy-52-1998-puerto-vallarta": {
+      "at": "2026-11-27T18:28:34.131Z",
+      "boatId": "mcconaghy-52-1998-puerto-vallarta",
+      "title": "McConaghy Bermuda 52",
+      "builder": "McConaghy",
+      "model": "Bermuda 52",
+      "year": 1998,
+      "action": "note",
+      "note": "This is not a catamaran"
     }
   }
 }
