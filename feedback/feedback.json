@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-27T18:28:05.153Z",
+  "updatedAt": "2026-11-27T18:28:07.274Z",
   "items": [
     {
       "at": "2026-10-07T01:39:48.023Z",
@@ -1170,6 +1170,16 @@
       "year": 2014,
       "action": "skip",
       "note": ""
+    },
+    {
+      "at": "2026-11-27T18:28:07.274Z",
+      "boatId": "catana-47-2014-la-rochelle",
+      "title": "Catana 47",
+      "builder": "Catana",
+      "model": "47",
+      "year": 2014,
+      "action": "skip",
+      "note": ""
     }
   ],
   "byId": {
@@ -2079,6 +2089,16 @@
       "title": "Maine Cat P44",
       "builder": "Maine Cat",
       "model": "P44",
+      "year": 2014,
+      "action": "skip",
+      "note": ""
+    },
+    "catana-47-2014-la-rochelle": {
+      "at": "2026-11-27T18:28:07.274Z",
+      "boatId": "catana-47-2014-la-rochelle",
+      "title": "Catana 47",
+      "builder": "Catana",
+      "model": "47",
       "year": 2014,
       "action": "skip",
       "note": ""
