@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-19T17:31:14.129Z",
+  "updatedAt": "2026-11-27T18:27:51.232Z",
   "items": [
     {
       "at": "2026-10-07T01:39:48.023Z",
@@ -1140,6 +1140,16 @@
       "year": 2025,
       "action": "skip",
       "note": ""
+    },
+    {
+      "at": "2026-11-27T18:27:51.232Z",
+      "boatId": "catana-40-1992-french-polynesia-listed-under-wa",
+      "title": "Catana 40",
+      "builder": "Catana",
+      "model": "40",
+      "year": 1992,
+      "action": "skip",
+      "note": ""
     }
   ],
   "byId": {
@@ -2030,6 +2040,16 @@
       "builder": "Gunboat",
       "model": "72 flybridge",
       "year": 2025,
+      "action": "skip",
+      "note": ""
+    },
+    "catana-40-1992-french-polynesia-listed-under-wa": {
+      "at": "2026-11-27T18:27:51.232Z",
+      "boatId": "catana-40-1992-french-polynesia-listed-under-wa",
+      "title": "Catana 40",
+      "builder": "Catana",
+      "model": "40",
+      "year": 1992,
       "action": "skip",
       "note": ""
     }
