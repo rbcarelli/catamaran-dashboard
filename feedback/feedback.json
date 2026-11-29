@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-27T18:28:34.131Z",
+  "updatedAt": "2026-11-29T01:55:04.920Z",
   "items": [
     {
       "at": "2026-10-07T01:39:48.023Z",
@@ -1200,6 +1200,16 @@
       "year": 1998,
       "action": "note",
       "note": "This is not a catamaran"
+    },
+    {
+      "at": "2026-11-29T01:55:04.920Z",
+      "boatId": "outremer-38-1996-le-marin",
+      "title": "Outremer 38/40",
+      "builder": "Outremer",
+      "model": "38/40",
+      "year": 1996,
+      "action": "skip",
+      "note": ""
     }
   ],
   "byId": {
@@ -2142,6 +2152,16 @@
       "year": 1998,
       "action": "note",
       "note": "This is not a catamaran"
+    },
+    "outremer-38-1996-le-marin": {
+      "at": "2026-11-29T01:55:04.920Z",
+      "boatId": "outremer-38-1996-le-marin",
+      "title": "Outremer 38/40",
+      "builder": "Outremer",
+      "model": "38/40",
+      "year": 1996,
+      "action": "skip",
+      "note": ""
     }
   }
 }
