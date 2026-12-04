@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T10:25:50.099Z",
+  "updatedAt": "2026-12-04T10:27:20.957Z",
   "items": [
     {
       "at": "2026-10-07T01:39:48.023Z",
@@ -1250,6 +1250,16 @@
       "year": 2008,
       "action": "skip",
       "note": ""
+    },
+    {
+      "at": "2026-12-04T10:27:20.957Z",
+      "boatId": "marsaudon-composites-42-2023-bastia",
+      "title": "Marsaudon Composites ORC 42 / TS42",
+      "builder": "Marsaudon Composites",
+      "model": "ORC 42 / TS42",
+      "year": 2023,
+      "action": "skip",
+      "note": ""
     }
   ],
   "byId": {
@@ -2240,6 +2250,16 @@
       "builder": "Catana",
       "model": "50",
       "year": 2008,
+      "action": "skip",
+      "note": ""
+    },
+    "marsaudon-composites-42-2023-bastia": {
+      "at": "2026-12-04T10:27:20.957Z",
+      "boatId": "marsaudon-composites-42-2023-bastia",
+      "title": "Marsaudon Composites ORC 42 / TS42",
+      "builder": "Marsaudon Composites",
+      "model": "ORC 42 / TS42",
+      "year": 2023,
       "action": "skip",
       "note": ""
     }
