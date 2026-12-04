@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T10:07:22.775Z",
+  "updatedAt": "2026-12-04T10:25:50.099Z",
   "items": [
     {
       "at": "2026-10-07T01:39:48.023Z",
@@ -1240,6 +1240,16 @@
       "year": 1988,
       "action": "skip",
       "note": ""
+    },
+    {
+      "at": "2026-12-04T10:25:50.099Z",
+      "boatId": "catana-50-2008-almer-a",
+      "title": "Catana 50",
+      "builder": "Catana",
+      "model": "50",
+      "year": 2008,
+      "action": "skip",
+      "note": ""
     }
   ],
   "byId": {
@@ -2220,6 +2230,16 @@
       "builder": "1988 Custom Gils Catamaran",
       "model": null,
       "year": 1988,
+      "action": "skip",
+      "note": ""
+    },
+    "catana-50-2008-almer-a": {
+      "at": "2026-12-04T10:25:50.099Z",
+      "boatId": "catana-50-2008-almer-a",
+      "title": "Catana 50",
+      "builder": "Catana",
+      "model": "50",
+      "year": 2008,
       "action": "skip",
       "note": ""
     }
