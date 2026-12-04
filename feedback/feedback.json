@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T10:06:11.962Z",
+  "updatedAt": "2026-12-04T10:07:22.775Z",
   "items": [
     {
       "at": "2026-10-07T01:39:48.023Z",
@@ -1230,6 +1230,16 @@
       "year": 1996,
       "action": "skip",
       "note": ""
+    },
+    {
+      "at": "2026-12-04T10:07:22.775Z",
+      "boatId": "1988-custom-gils-catamaran-1988-georgia-usa",
+      "title": "1988 Custom Gils Catamaran",
+      "builder": "1988 Custom Gils Catamaran",
+      "model": null,
+      "year": 1988,
+      "action": "skip",
+      "note": ""
     }
   ],
   "byId": {
@@ -2200,6 +2210,16 @@
       "builder": "Outremer",
       "model": "38/40",
       "year": 1996,
+      "action": "skip",
+      "note": ""
+    },
+    "1988-custom-gils-catamaran-1988-georgia-usa": {
+      "at": "2026-12-04T10:07:22.775Z",
+      "boatId": "1988-custom-gils-catamaran-1988-georgia-usa",
+      "title": "1988 Custom Gils Catamaran",
+      "builder": "1988 Custom Gils Catamaran",
+      "model": null,
+      "year": 1988,
       "action": "skip",
       "note": ""
     }
