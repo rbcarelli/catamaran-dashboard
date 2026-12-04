@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T10:27:20.957Z",
+  "updatedAt": "2026-12-04T10:28:01.595Z",
   "items": [
     {
       "at": "2026-10-07T01:39:48.023Z",
@@ -1260,6 +1260,16 @@
       "year": 2023,
       "action": "skip",
       "note": ""
+    },
+    {
+      "at": "2026-12-04T10:28:01.595Z",
+      "boatId": "catana-47-2011-canet-en-roussillon-3",
+      "title": "Catana 47",
+      "builder": "Catana",
+      "model": "47",
+      "year": 2011,
+      "action": "watch",
+      "note": ""
     }
   ],
   "byId": {
@@ -2261,6 +2271,16 @@
       "model": "ORC 42 / TS42",
       "year": 2023,
       "action": "skip",
+      "note": ""
+    },
+    "catana-47-2011-canet-en-roussillon-3": {
+      "at": "2026-12-04T10:28:01.595Z",
+      "boatId": "catana-47-2011-canet-en-roussillon-3",
+      "title": "Catana 47",
+      "builder": "Catana",
+      "model": "47",
+      "year": 2011,
+      "action": "watch",
       "note": ""
     }
   }
