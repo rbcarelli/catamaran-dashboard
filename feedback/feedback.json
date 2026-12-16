@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T10:28:01.595Z",
+  "updatedAt": "2026-12-16T13:15:32.599Z",
   "items": [
     {
       "at": "2026-10-07T01:39:48.023Z",
@@ -1270,6 +1270,16 @@
       "year": 2011,
       "action": "watch",
       "note": ""
+    },
+    {
+      "at": "2026-12-16T13:15:32.599Z",
+      "boatId": "schionning-1280-2023-cahuna",
+      "title": "Schionning Arrow (Aarow) 1280S",
+      "builder": "Schionning",
+      "model": "Arrow (Aarow) 1280S",
+      "year": 2023,
+      "action": "ack-sold",
+      "note": ""
     }
   ],
   "byId": {
@@ -1444,13 +1454,13 @@
       "note": ""
     },
     "schionning-1280-2023-cahuna": {
-      "at": "2026-11-27T18:27:55.600Z",
+      "at": "2026-12-16T13:15:32.599Z",
       "boatId": "schionning-1280-2023-cahuna",
       "title": "Schionning Arrow (Aarow) 1280S",
       "builder": "Schionning",
       "model": "Arrow (Aarow) 1280S",
       "year": 2023,
-      "action": "watch",
+      "action": "ack-sold",
       "note": ""
     },
     "outremer-45-2016-big-turtle": {
