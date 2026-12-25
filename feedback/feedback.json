@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T04:29:37.014Z",
+  "updatedAt": "2026-12-25T04:49:00.844Z",
   "items": [
     {
       "at": "2026-10-07T01:39:48.023Z",
@@ -1300,6 +1300,16 @@
       "year": 2018,
       "action": "watch",
       "note": ""
+    },
+    {
+      "at": "2026-12-25T04:49:00.844Z",
+      "boatId": "marsaudon-composites-ts5-2021-gdd",
+      "title": "Marsaudon Composites TS5",
+      "builder": "Marsaudon Composites",
+      "model": "TS5",
+      "year": 2021,
+      "action": "skip",
+      "note": ""
     }
   ],
   "byId": {
@@ -2331,6 +2341,16 @@
       "model": "4X",
       "year": 2018,
       "action": "watch",
+      "note": ""
+    },
+    "marsaudon-composites-ts5-2021-gdd": {
+      "at": "2026-12-25T04:49:00.844Z",
+      "boatId": "marsaudon-composites-ts5-2021-gdd",
+      "title": "Marsaudon Composites TS5",
+      "builder": "Marsaudon Composites",
+      "model": "TS5",
+      "year": 2021,
+      "action": "skip",
       "note": ""
     }
   }
