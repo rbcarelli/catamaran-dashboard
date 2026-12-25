@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T04:29:31.064Z",
+  "updatedAt": "2026-12-25T04:29:37.014Z",
   "items": [
     {
       "at": "2026-10-07T01:39:48.023Z",
@@ -1290,6 +1290,16 @@
       "year": 1988,
       "action": "skip",
       "note": ""
+    },
+    {
+      "at": "2026-12-25T04:29:37.014Z",
+      "boatId": "outremer-4-2018-ti-marick",
+      "title": "Outremer 4X",
+      "builder": "Outremer",
+      "model": "4X",
+      "year": 2018,
+      "action": "watch",
+      "note": ""
     }
   ],
   "byId": {
@@ -2311,6 +2321,16 @@
       "model": "Gils Catamaran 60",
       "year": 1988,
       "action": "skip",
+      "note": ""
+    },
+    "outremer-4-2018-ti-marick": {
+      "at": "2026-12-25T04:29:37.014Z",
+      "boatId": "outremer-4-2018-ti-marick",
+      "title": "Outremer 4X",
+      "builder": "Outremer",
+      "model": "4X",
+      "year": 2018,
+      "action": "watch",
       "note": ""
     }
   }
