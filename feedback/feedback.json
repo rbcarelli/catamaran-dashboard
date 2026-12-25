@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T13:15:32.599Z",
+  "updatedAt": "2026-12-25T04:29:31.064Z",
   "items": [
     {
       "at": "2026-10-07T01:39:48.023Z",
@@ -1280,6 +1280,16 @@
       "year": 2023,
       "action": "ack-sold",
       "note": ""
+    },
+    {
+      "at": "2026-12-25T04:29:31.064Z",
+      "boatId": "custom-60-1988-brunswick",
+      "title": "Custom Gils Catamaran 60",
+      "builder": "Custom",
+      "model": "Gils Catamaran 60",
+      "year": 1988,
+      "action": "skip",
+      "note": ""
     }
   ],
   "byId": {
@@ -2291,6 +2301,16 @@
       "model": "47",
       "year": 2011,
       "action": "watch",
+      "note": ""
+    },
+    "custom-60-1988-brunswick": {
+      "at": "2026-12-25T04:29:31.064Z",
+      "boatId": "custom-60-1988-brunswick",
+      "title": "Custom Gils Catamaran 60",
+      "builder": "Custom",
+      "model": "Gils Catamaran 60",
+      "year": 1988,
+      "action": "skip",
       "note": ""
     }
   }
